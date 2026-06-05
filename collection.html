@@ -1,0 +1,464 @@
+<html>
+    <head>
+        <meta  name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" href="ficon.png">
+        <title>Furniture-MART Collection</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <script src="js/bootstrap.bundle.min.js"></Script>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background: #f8f6f3;
+            }
+            .hero{
+                background:url("background.jpg")center/cover no-repeat;
+                padding: 120px 0;
+            }
+            .hero h1{
+                font-weight: bold;
+                font-size: 48px;
+                color: white;
+            }
+            .hero span{
+                color: rgb(214, 120, 53);
+            }
+            .hero p{
+                color: #fff;
+                font-weight: bold;
+            }
+            .btn{
+                border: none;
+                width: 30%;
+                height: 50px;
+                font-size: 20px;
+                font-weight: bold;
+            }
+            .btn:hover{
+                background: white;
+                color: black;
+            }
+            .section-title{
+                text-align: center;
+                font-size: 38px;
+                font-weight: bold;
+                margin: 60px 0 30px;
+            }
+            .collection-card{
+                background: #fff;
+                border-radius: 12px;
+                overflow: hidden;
+                transition: 0.3s;
+                height: 100%;
+            }
+            .collection-card:hover{
+                transform: translateY(-5px);
+                 box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            }
+            .collection-card img{
+                width: 100%;
+                height: 230px;
+            }
+            .card-content{
+                padding: 20px;
+            }
+            .card-content h5{
+                font-weight: bold;
+                margin-bottom: 10px;
+            }
+            .card-content p{
+                color: #666;
+                font-size: 14px;
+            }
+            button{
+                border: none;
+                width: 40%;
+                height:40px ;
+                border-radius: 5px;
+                font-weight: bold;
+                background: black;
+                color: white;
+            }
+            button:hover{
+               background: blue;
+                color: white; 
+            }
+            a{
+                text-decoration: none;
+                color: white;
+            }
+            .features{
+                background:#fff;
+                padding: 40px 0;
+                margin-top: 60px;
+            }
+            .feature-box{
+                text-align: center;
+                padding: 20px;
+            }
+            .feature-box h6{
+                font-weight: bold;
+            }
+            #image{
+                border-radius: 10px;
+                width: 50px;
+                height: 50px;
+            }
+            .newsletter{
+                background:#fbe7cb;
+                padding: 50px 20px ;
+                border-radius: 15px;
+                margin: 60px 0;
+                transition: .3s;
+            }
+            .newsletter:hover{
+                transform: translateY(-8px);
+                box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+            }
+            .newsletter input{
+                height: 50px;
+                border: none;
+                border-radius: 5px;
+                padding-left: 15px;
+            }
+            .newsletter button{
+                height: 50px;
+                border: none;
+                background: #000;
+                color: #fff;
+                padding: 0 25px;
+                border-radius: 5px;
+            }
+            #h2{
+                font-weight: bold;
+                font-size: 35px;
+            }
+            #p{
+              font-weight: bold;
+                font-size: 15px;  
+            }.btn-shop{
+            background:#fff;
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight:bold ;
+           }
+           .btn-shop:hover{
+            background:#000;
+            color: #fff;
+           }
+           .copyright{
+            border: 1px solid #ddd;
+            margin-top: 40px;
+            padding-top: 20px;
+            text-align: center;
+            color: #777;
+            font-size: 14px;
+            font-weight: bold;
+           }
+           .footer-section{
+                background: #ffffff;
+            }
+            .footer-section ul li{
+                margin-bottom: 10px;
+            }
+            .footer-section h5{
+                color: #222;
+            }
+            .footer-section ul li a{
+                text-decoration: none;
+                color: #6c757d;
+                transition: 0.3s;
+            }
+            .footer-section ul li a:hover{
+                color: #000;
+                padding-left: 4px;
+            }
+            .section-icons{
+                display: flex;
+                gap: 18px;
+            }
+            #d{
+                width: 50px;
+                height: 50px;
+                border-radius: 50px;
+                transition: 0.3s;
+            }
+            #d:hover{
+                transform: translateY(-3px);
+            }
+            @media(max-width:992px){
+                .hero{
+                    text-align: center;
+                }
+                .hero h1{
+                    font-size: 40px;
+                }
+                .hero .row{
+                    gap: 30px;
+                }
+            }
+            @media(max-width:768px){
+                .hero{
+                    padding: 50px 0;
+                }
+                .hero h1{
+                    font-size: 32px;
+                }
+                .section-title{
+                    font-size: 30px;
+                }
+                .newsletter .d-flex{
+                    flex-direction: column;
+                }
+                .newsletter button{
+                    width: 100%;
+                    margin-top: 10px;
+                }
+            }
+            @media(max-width:576px){
+                .hero h1{
+                    font-size: 26px;
+                }
+                .collection-card img{
+                    height: 200px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <section class="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h1>Furniture Collections Designed for <span>Every Lifestyle</span></h1>
+                        <p>
+                            Explore our curated collections thoughtfully designed to bring style, comfort and functionality to your home.
+                        </p>
+                        <a class="btn-shop" href="shop.html">Shop Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="container">
+            <h2 class="section-title">Our Collections</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionm.jpg">
+                        <div class="card-content">
+                            <h5>Modern Collection</h5>
+                            <p>Modern Designs with comfort and luxury.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionmal.webp">
+                        <div class="card-content">
+                            <h5>Manimalist Collection</h5>
+                            <p>Clean lines, subtle tones and functional pieces for a clutter-free home.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectiond.jpg">
+                        <div class="card-content">
+                            <h5>Dining Collection</h5>
+                            <p>Light woods, neutal colors, and timeless designs inspired by nature.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="outdoorfurniture.jpg">
+                        <div class="card-content">
+                            <h5>Outdoor Collection</h5>
+                            <p>Durable and stylish furniture for patios, gardens and outdoor spaces.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionoffice.jpg">
+                        <div class="card-content">
+                            <h5>Office Collection</h5>
+                            <p>Ergonomic and stylish solutions to create a productive workspace.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collections.webp">
+                        <div class="card-content">
+                            <h5>Storage Collection</h5>
+                            <p>Smart Storage solutions that help you stay organized in style.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionclassic.jpeg">
+                        <div class="card-content">
+                            <h5>Classic Collection</h5>
+                            <p>Timeless pieces with elegant details that never go out of style.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionkids.webp">
+                        <div class="card-content">
+                            <h5>Kids Collection</h5>
+                            <p>Fun, safe and functional furniture designed for kids and teens.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionlu.jpg">
+                        <div class="card-content">
+                            <h5>Luxury Collection</h5>
+                            <p>Premuim materials and refined designs for a luxurious living experience.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionre.webp">
+                        <div class="card-content">
+                            <h5>Reception & Lobby Collection</h5>
+                            <p>Modern Designs with comfort and luxury.</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectionkit.webp">
+                        <div class="card-content">
+                            <h5>Kitchen  Collection</h5>
+                            <p>Timeless pieces with elegant details that never go out of style..</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="collection-card">
+                        <img src="collectiondre.webp">
+                        <div class="card-content">
+                            <h5>Dressing Tables Collection</h5>
+                            <p>Clean lines, subtle tones and functional pieces for a clutter-free home..</p>
+                            <button><a href="">View Items</a></button>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+        </div>
+        <section class="features">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="feature-box">
+                            <img id="image" src="shipping.png">
+                            <h6>Free Shipping</h6>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="feature-box">
+                            <img id="image" src="day.png">
+                            <h6>30-Day Returns</h6>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="feature-box">
+                            <img id="image" src="payment.png">
+                            <h6>Secure Payments</h6>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="feature-box">
+                            <img id="image" src="support1.png">
+                            <h6>24/7 Support</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="container">
+            <div class="newsletter">
+                <div class="row align-items-center">
+                  <div class="col-lg-6 mb-4 mb-lg-0">
+                <h2 id="h2">Stay Inspired</h2>
+                <p id="p">Subscribe to get updates on new collections, exclusive offers and design inspiration.</p>
+                </div>
+               <div class="col-lg-6">
+                <div class="d-flex gap-2">
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+                </div>
+            </div>
+        </div>
+        <footer class="footer-section py-5">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-4 col-md-6">
+                        <h3 class="fw-bold mb-3"><span class="text-warning">Furniture-MART<span></h3>
+                            <p>We provide high-quality furniture that brings comfort, style, and elegance to your home. </p>
+                            <div class="social-icons">
+                                <img id="d" src="facebook.png">
+                                 <img id="d" src="instagram.png">
+                                  <img id="d" src="twitter1.png">
+                                   <img id="d" src="telegram.png">
+                            </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5 class="mb-3 fw-semibold">Shop</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">All Products</a></li>
+                            <li><a href="#">Living Room</a></li>
+                            <li><a href="#">Bedroom</a></li>
+                            <li><a href="#">Dining Room</a></li>
+                            <li><a href="#">Office</a></li>
+                            <li><a href="#">Outdoor</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5 class="mb-3 fw-semibold">Company</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Our Blog</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Career</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5 class="mb-3 fw-semibold">Customer Service</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">Shipping Policy</a></li>
+                            <li><a href="#">Returns & Refunds</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Track Order</a></li>
+                        </ul>
+                    </div>
+                </div>
+        <div class="copyright">
+            C 2026 Furniture-MART. All Rights Reserved.
+        </div>
+    </body>
+</html>

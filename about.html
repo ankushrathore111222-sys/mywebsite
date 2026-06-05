@@ -1,0 +1,410 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="icon" href="ficon.png">
+        <title>Furniture-MART About</title>
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <style>
+            .hero{
+                padding: 90px 0;
+                background: url("collectionm.jpg")center/cover no-repeat;
+            }
+            .hero h1{
+                font-size: 52px;
+                font-weight: 700;
+                line-height: 1.2;
+                color: white;
+            }
+            .hero p{
+                color: #f1f1f1;
+                margin: 20px 0  ;
+                font-weight: bold;
+            }
+            .btn{
+                padding: 12px 28px;
+                background: black;
+                font-weight: bold;
+                color: white;
+                font-size: 18px;
+                border-radius: 6px;
+            }
+            .btn:hover{
+                background: #666;
+                color: white;
+            }
+            .section-title{
+                font-size: 48px;
+                font-weight: bold;
+                margin-bottom: 20px;
+            }
+            .story img{
+                width: 100%;
+                border-radius: 10px;
+            }
+            .story{
+                padding: 80px 0;
+            }
+            .section-heading{
+                font-size: 15px;
+                color: rgb(211, 145, 30);
+                font-weight: bold;
+            }
+            #heading{
+                font-style: italic;
+                font-size: 20px;
+                font-weight: bold;
+                color: rgb(211, 145, 30);
+            }
+            #p{
+                font-weight: bold;
+            }
+            .team{
+                padding: 80px 0;
+                background-color: #fafafa;
+            }
+            .team-card{
+                background: #fff;
+                border-radius: 12px;
+                overflow: hidden;
+                text-align: center;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.6);
+                transition: 0.3s;
+            }
+            .team-card:hover{
+                transform: translateY(-5px);
+            }
+            .team-card h5{
+                margin-top: 15px;
+                font-weight: bold;
+            }
+            .team-card p{
+                color: #777;
+                margin-bottom: 15px;
+                font-weight: bold;
+            }
+            .team-card img{
+                width: 100%;
+                height: 220px;
+            }
+            .section-h{
+                color: rgb(211, 145, 30);
+                font-weight: bold;
+            }
+            .section-t{
+                font-weight: bold;
+                font-size: 60px;
+            }
+            .section-p{
+                font-weight: bold;
+                font-size: 20px;
+                color: #666;
+            }
+            .stats{
+                background:url("banner1.webp")center/cover no-repeat;
+                color: #fff;
+                padding: 60px 0;
+                border-radius: 10px;
+            }
+            .stats h2{
+                font-size: 42px;
+                font-weight: bold;
+            }
+            .stats p{
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .testimonial{
+                padding: 80px 0;
+            }
+            .testimonial-card{
+                border: 1px solid #eee;
+                border-radius: 12px;
+                padding: 25px;
+                height: 100%;
+                background: #fff;
+                transition: 0.3s;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.8);
+            }
+            .testimonial-card:hover{
+                transform: translateY(-5px);
+            }
+            .testimonial-card img{
+                width: 80px;
+                height: 80px;
+                border-radius: 50px;
+            }
+            .testimonial-card p{
+                font-weight: bold;
+                color: #666;
+                font-size: 15px;
+            }
+            .testimonial-card h6{
+                font-weight: bold;
+                color: rgb(210, 135, 30);
+                font-size: 20px;
+            }
+            .section-head{
+                font-size: 15px;
+                font-weight: bold;
+                color: rgb(210, 135, 30);
+            }
+            .section-topic{
+                font-size: 60px;
+                font-weight: bold;
+            }
+            .footer-bottom{
+                border-top: 1px solid #ddd;
+                margin-top: 40px;
+                padding-top: 20px;
+                text-align: center;
+                color: #777;
+                font-weight: bold;
+            }
+            .footer-section{
+                background: #ffffff;
+            }
+            .footer-section ul li{
+                margin-bottom: 10px;
+            }
+            .footer-section h5{
+                color: #222;
+            }
+            .footer-section ul li a{
+                text-decoration: none;
+                color: #6c757d;
+                transition: 0.3s;
+            }
+            .footer-section ul li a:hover{
+                color: #000;
+                padding-left: 4px;
+            }
+            .section-icons{
+                display: flex;
+                gap: 18px;
+            }
+            #d{
+                width: 50px;
+                height: 50px;
+                border-radius: 50px;
+                transition: 0.3s;
+            }
+            #d:hover{
+                transform: translateY(-3px);
+            }
+            @media(max-width:991px){
+                .hero{
+                    text-align: center;
+                }
+                .hero h1{
+                    font-size: 40px;
+                }
+                .hero img{
+                    margin-top: 40px;
+                }
+                .section-title{
+                    font-size: 30px;
+                }
+            }
+            @media(max-width:576px){
+                .hero h1{
+                    font-size: 32px;
+                }
+                .section-title{
+                    font-size: 26px;
+                }
+                .stats h2{
+                    font-size: 30px;
+                }
+                .topbar{
+                    text-align: center;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <section class="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-5">
+                        <h1>Crafting Furniture That Brings Life To Your Home</h1>
+                        <p>
+                            We  believe furniture is more than functionality. It reflects your personality and style Beautifully.
+                        </p>
+                        <a href="collection.html" class="btn">Our Collection</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="story">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <img src="craft.webp">
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="section-heading">OUR STORY</h3>
+                        <h2 class="section-title">Built on Passion, Focused on Quality</h2>
+                        <p id="p" class="text-muted mb-4">
+                            Furniture-MART was founded with a simple mission - to create beautiful, durable and functional furniture  that enhance everyday living. From our humble beginnings as a local workshop to becoming a trusted name in modern furniture, our journey has always been driven by passion, craftsmanship and our customers.
+                        </p>
+                        <div class="mb-3">
+                            <h2 id="heading" class="bi-check-circle-fill">Thoughtful Designs</h2>
+                        </div>
+                        <div class="mb-3">
+                            <h2 id="heading" class="bi-check-circle-fill">Premium Materials</h2>
+                        </div>
+                        <div class="mb-3">
+                            <h2 id="heading" class="bi-check-circle-fill">Sustainable Practices</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="team">
+            <div class="container text-center">
+                <h3 class="section-h">OUR TEAM</h3>
+                <h2 class="section-t">The People Behind Furniture-MART</h2>
+                <p class="section-p">A passionate team of designers, craftsmans and dreamers working together to bring you furniture you'll love for years to come.</p>
+                <div class="row g-4 mt-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="team-card">
+                            <img src="team.jpg">
+                            <h5>Gaurav Singh</h5>
+                            <p>Founder & CEO</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="team-card">
+                            <img src="team3.jpg">
+                            <h5>Deepika Verma</h5>
+                            <p>Head of Design</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="team-card">
+                            <img src="team1.jpg">
+                            <h5>Aditya Shrivastava</h5>
+                            <p>Production Manager</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="team-card">
+                            <img src="team4.avif">
+                            <h5>Radhika Roy</h5>
+                            <p>Customer Experience</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="stats">
+            <div class="container">
+                <div class="row text-center g-4">
+                    <div class="col-6 col-lg-3">
+                        <h2>14+</h2>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h2>25K+</h2>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h2>500+</h2>
+                        <p>Products</p>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <h2>30+</h2>
+                        <p>Countries</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="testimonial">
+            <div class="container text-center">
+                <h3 class="section-head">WHAT OUR CUSTOMERS SAY</h3>
+                <h2 class="section-topic">Loved by Thousands</h2>
+                <div class="row mt-4 g-4">
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <p>
+                                "The quality and design are exceptional. My living room looks premium now."
+                            </p>
+                            <img src="test1.jpg">
+                            <h6>Liam Johnson</h6>
+                            <p>Sydney, Australia</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <p>
+                                "Fast delivery and amazing customer support. Highly recommended."
+                            </p>
+                            <img src="photo1.jpg">
+                            <h6>Brooklyn Simmons</h6>
+                            <p>New York, USA</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-card">
+                            <p>
+                                "Beautiful furniture with excellent craftsmanship and modern design."
+                            </p>
+                            <img src="photo2.jpg">
+                            <h6>Jane Cooper</h6>
+                            <p>London, UK</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer-section py-5">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-4 col-md-6">
+                        <h3 class="fw-bold mb-3"><span class="text-warning">Furniture-MART<span></h3>
+                            <p>We provide high-quality furniture that brings comfort, style, and elegance to your home. </p>
+                            <div class="social-icons">
+                                <img id="d" src="facebook.png">
+                                 <img id="d" src="instagram.png">
+                                  <img id="d" src="twitter1.png">
+                                   <img id="d" src="telegram.png">
+                            </div>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5 class="mb-3 fw-semibold">Shop</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">All Products</a></li>
+                            <li><a href="#">Living Room</a></li>
+                            <li><a href="#">Bedroom</a></li>
+                            <li><a href="#">Dining Room</a></li>
+                            <li><a href="#">Office</a></li>
+                            <li><a href="#">Outdoor</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5 class="mb-3 fw-semibold">Company</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Our Blog</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#">Career</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-2 col-md-6 col-6">
+                        <h5 class="mb-3 fw-semibold">Customer Service</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#">Shipping Policy</a></li>
+                            <li><a href="#">Returns & Refunds</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Track Order</a></li>
+                        </ul>
+                    </div>
+                </div>
+        <div class="footer-bottom">
+            C 2026 Furniture-MART. All Rights Reserved.
+        </div>
+    </body>
+</html>
